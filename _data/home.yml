@@ -19,4 +19,8 @@ project_entries:
 
   - title: Machine Learning Model-Learning Portfolio
     url: https://github.com/hariharan-cscc/hariharan-cscc-github.io/blob/main/Machine-Learning-Model.md
-    desc: This is Week3 assignment
+    desc: This is Week3 assignment1
+
+  - title: Large Language Model-Learning Portfolio
+    url: https://github.com/hariharan-cscc/hariharan-cscc-github.io/blob/main/Large-Language-Model-Research.md
+    desc: This is Week5 assignment
